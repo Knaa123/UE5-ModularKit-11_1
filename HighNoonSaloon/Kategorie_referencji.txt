@@ -1,0 +1,12 @@
+﻿High Noon Saloon - kategorie zdjec referencyjnych
+
+Details: 3
+Doors: 3
+Exteriors: 21
+Facades: 0
+Interior: 2
+Materials: 7
+Roofs: 2
+Windows: 2
+
+Razem: 40
